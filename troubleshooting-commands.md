@@ -7,8 +7,10 @@ docker exec -it <container-name> sh
 
 # see what interfaces have started. if tun0 is not listed, there was an error
 # starting the VPN connection
-ss -tlpn
+ip addr show
 
+# see what ports are bound. 1080 should be on and used by dante
+ss -tlpn
 
 # what processes exists. you should see supervisor, openvpn, and dante
 ps aux

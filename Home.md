@@ -9,4 +9,4 @@ Welcome to the doxycannon wiki!
 
 ## Troublshooting
 
-[Useful Command](troubleshooting-commands)
+[Useful Commands](troubleshooting-commands)

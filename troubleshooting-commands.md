@@ -1,0 +1,18 @@
+```sh
+# access a running container
+##  get a container-name with `docker ps`
+docker exec -it <container-name> sh
+
+# From inside the containers
+
+# see what interfaces have started. if tun0 is not listed, there was an error
+# starting the VPN connection
+ss -tlpn
+
+
+# what processes exists. you should see supervisor, openvpn, and dante
+ps aux
+
+# Tail suprvisor error logs
+tail /var/log/supervisor
+```

@@ -7,6 +7,8 @@ Welcome to the doxycannon wiki!
 
 [Private Internet Access](private_internet_access)
 
+[Hide My Ass](hide_my_ass)
+
 ## Troublshooting
 
 [Useful Commands](troubleshooting-commands)

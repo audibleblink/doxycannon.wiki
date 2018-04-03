@@ -5,9 +5,9 @@ Welcome to the doxycannon wiki!
 
 ## Getting started with VPN providers
 
-[Private Internet Access](private_internet_access)
+[Private Internet Access](private-internet-access)
 
-[Hide My Ass](hide_my_ass)
+[Hide My Ass](hide-my-ass)
 
 ## Troublshooting
 

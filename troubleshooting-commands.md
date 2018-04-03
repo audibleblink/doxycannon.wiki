@@ -15,6 +15,9 @@ ss -tlpn
 # what processes exists. you should see supervisor, openvpn, and dante
 ps aux
 
+# Tail the STDOUT of failing programs
+supervisorctl tail (openvpn|dante)
+
 # Tail suprvisor error logs
 tail /var/log/supervisor
 ```

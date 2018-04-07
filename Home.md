@@ -1,13 +1,12 @@
 Welcome to the doxycannon wiki!
 
 ## Docker
-[Installing](installing-docker)
+* [Installing](installing-docker)
 
 ## Getting started with VPN providers
 
-[Private Internet Access](private-internet-access)
-
-[Hide My Ass](hide-my-ass)
+* [Private Internet Access](private-internet-access)
+* [Hide My Ass](hide-my-ass)
 
 ## Troublshooting
 

@@ -1,7 +1,5 @@
-~~HMA is currently undergoing testing. There seems to be some issue on which connection file you use (TCP/UDP).~~
-~~Some additional configuration of the host Docker daemon may need to be configured to allow for IPv6 traffic.~~
 
-To disable IPv6 with HMA append the following two lines to each *.ovpn file you want to use.
+IPv6 and Docker don't play well together. To disable IPv6 with HMA append the following two lines to each *.ovpn file you want to use.
 
 ```
 pull-filter ignore "ifconfig-ipv6"

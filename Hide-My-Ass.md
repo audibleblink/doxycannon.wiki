@@ -1,3 +1,9 @@
+Fetch all the HMA ovpn files
+
+```sh
+cd VPN
+wget https://vpn.hidemyass.com/vpn-config/vpn-configs.zip
+```
 
 IPv6 and Docker don't play well together. To disable IPv6 with HMA append the following two lines to each *.ovpn file you want to use.
 

@@ -1,7 +1,7 @@
 Welcome to the doxycannon wiki!
 
 ## Docker
-* [Installing](installing-docker)
+* [Installation](installing-docker)
 
 ## Getting started with VPN providers
 

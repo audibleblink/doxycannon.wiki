@@ -1,7 +1,4 @@
 ```sh
-# Create the necessary folder
-  mkdir VPN; cd VPN
-
 # Get the *.ovpn files from PIA
   wget https://www.privateinternetaccess.com/openvpn/openvpn.zip
   unzip openvpn.zip
